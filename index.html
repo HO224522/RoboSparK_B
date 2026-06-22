@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Maquette Stratégique - RoboSpark</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 12mm;
+            background-color: #0b0f19;
+            @bottom-right {
+                content: counter(page);
+                color: #64748b;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 8pt;
+            }
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+
+        /* Full bleed cover header style using negative margins */
+        .header-banner {
+            margin: -15mm -12mm 25px -12mm;
+            padding: 35px 12mm;
+            background: #111827;
+            border-bottom: 3px solid #10b981;
+            text-align: center;
+        }
+
+        .header-logo {
+            max-height: 90px;
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+
+        h1 {
+            color: #10b981;
+            font-size: 22pt;
+            margin: 0 0 8px 0;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 11pt;
+            margin: 0;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+
+        h2 {
+            color: #10b981;
+            font-size: 14pt;
+            margin: 25px 0 12px 0;
+            padding-left: 10px;
+            border-left: 4px solid #10b981;
+            page-break-after: avoid;
+        }
+
+        h3 {
+            color: #34d399;
+            font-size: 11pt;
+            margin: 18px 0 8px 0;
+            page-break-after: avoid;
+        }
+
+        p {
+            margin: 0 0 12px 0;
+            color: #cbd5e1;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin: 0 0 15px 0;
+            padding-left: 20px;
+            color: #cbd5e1;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .highlight-box {
+            background-color: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 6px;
+            padding: 12px 15px;
+            margin: 15px 0;
+        }
+
+        .highlight-box ul {
+            margin-bottom: 0;
+        }
+
+        /* Custom structural table design matching the theme */
+        .org-structure-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0 20px 0;
+        }
+
+        .org-structure-table td {
+            width: 33.33%;
+            vertical-align: top;
+            padding: 12px;
+            background-color: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 4px;
+        }
+
+        .org-title {
+            color: #10b981;
+            font-weight: bold;
+            font-size: 10.5pt;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #1f2937;
+            padding-bottom: 4px;
+        }
+
+        .org-desc {
+            font-size: 9pt;
+            color: #94a3b8;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        /* Standard data table */
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        table.data-table th {
+            background-color: #111827;
+            color: #10b981;
+            font-weight: bold;
+            text-align: left;
+            padding: 10px;
+            font-size: 9.5pt;
+            border: 1px solid #1f2937;
+            text-transform: uppercase;
+        }
+
+        table.data-table td {
+            padding: 10px;
+            font-size: 9pt;
+            border: 1px solid #1f2937;
+            color: #cbd5e1;
+            vertical-align: top;
+        }
+
+        table.data-table tr:nth-child(even) td {
+            background-color: #141b2d;
+        }
+
+        .rules-grid {
+            margin: 15px 0;
+        }
+
+        .rule-item {
+            background-color: #111827;
+            border-left: 3px solid #34d399;
+            padding: 10px 12px;
+            margin-bottom: 10px;
+            border-radius: 0 4px 4px 0;
+            page-break-inside: avoid;
+        }
+
+        .rule-title {
+            font-weight: bold;
+            color: #34d399;
+            margin-bottom: 4px;
+        }
+
+        .rule-text {
+            margin: 0;
+            font-size: 9.5pt;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-banner">
+        <img src="logo.png" alt="Logo RoboSpark" class="header-logo">
+        <h1>RoboSpark</h1>
+        <div class="subtitle">Maquette Stratégique Globale & Structure d'Actionnariat Volontaire</div>
+    </div>
+
+    <h2>1. Vision & Identité : L'Approche "Hard-Core Engineering"</h2>
+    <p>
+        RoboSpark se positionne comme un hub d'ingénierie lourde et d'innovation de rupture, rompant avec les approches purement académiques pour instaurer la culture du prototypage rapide et de l'apprentissage par la pratique (<em>hands-on learning</em>). Inspiré des modèles de performance de la Silicon Valley, le hub vise l'efficacité maximale, la prise de risque calculée et la résolution méthodique de verrous techniques complexes.
+    </p>
+    
+    <div class="highlight-box">
+        <ul>
+            <li><strong>Le Manifeste :</strong> Catalyser l'émergence de la prochaine génération de concepteurs de systèmes matériels (<em>hardware</em>) et logiciels (<em>software</em>) de premier plan.</li>
+            <li><strong>Les Domaines Piliers :</strong> Électronique embarquée (microcontrôleurs, architectures de traitement), robotique industrielle, mécatronique appliquée et intelligence artificielle embarquée (vision par ordinateur, IoT).</li>
+        </ul>
+    </div>
+
+    <h2>2. Structure du Hub & Organisation Opérationnelle</h2>
+    <p>
+        L'organisation interne est conçue pour optimiser l'agilité et garantir une transition fluide entre la conception de laboratoire et l'exécution sur le terrain. Les opérations s'articulent autour de trois directions clés sous la supervision du Directeur Général.
+    </p>
+
+    <table class="org-structure-table">
+        <tr>
+            <td>
+                <div class="org-title">R&D & Robotique</div>
+                <p class="org-desc">Conception d'architectures matérielles, routage de circuits électroniques, intégration de capteurs/actionneurs et modélisation mécanique avancée.</p>
+            </td>
+            <td>
+                <div class="org-title">Programmes & Formation</div>
+                <p class="org-desc">Ingénierie pédagogique, déploiement opérationnel des ateliers dans les établissements cibles, encadrement des concours techniques et édition des livrables didactiques.</p>
+            </td>
+            <td>
+                <div class="org-title">Opérations & Logistique</div>
+                <p class="org-desc">Gestion de la chaîne logistique d'approvisionnement des composants électroniques, supervision multi-sites, maintenance des infrastructures de calcul et maintenance du parc.</p>
+            </td>
+        </tr>
+    </table>
+
+    <h2>3. Programme Pilote de Lancement : "RoboSpark Burkina"</h2>
+    <p>
+        Afin de valider la méthodologie du hub, un programme initial de renforcement des compétences d'une durée de six mois est déployé. Ce jalon sert de banc d'essai pour l'écosystème technique global du hub.
+    </p>
+    <ul>
+        <li><strong>Objectif quantitatif :</strong> Sélection sur critères d'excellence et formation intensive de 80 jeunes talents scientifiques à fort potentiel.</li>
+        <li><strong>Déploiement territorial :</strong> Implantation simultanée au sein de deux centres pivots (Ouagadougou et Bobo-Dioulasso) pour acter l'extension des opportunités technologiques.</li>
+        <li><strong>Restitution & Pérennisation :</strong> Clôture par une compétition de projets d'automatisation répondant à des problématiques réelles, suivie de la dotation de kits de développement pour la création de clubs scientifiques autonomes.</li>
+    </ul>
+
+    <h2>4. Plan de Recrutement des Volontaires : Le Modèle "Sweat Equity"</h2>
+    <p>
+        Pour engager des compétences de haut niveau tout en préservant la capacité d'autofinancement initiale, RoboSpark implémente un système strict d'actionnariat par le travail (<em>Sweat Equity</em>). Les collaborateurs clés ne perçoivent pas de rémunération en numéraire lors de la phase d'amorçage, mais acquièrent des parts du capital social proportionnellement à leurs livrables et à leur implication concrète.
+    </p>
+
+    <h3>Table d'Allocation du Capital (Base de calcul sur l'enveloppe volontaires)</h3>
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th style="width: 25%;">Rôle visé</th>
+                <th style="width: 25%;">Profil requis</th>
+                <th style="width: 38%;">Livrable / Objectif de performance</th>
+                <th style="width: 12%;">Parts cibles</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Expert Systèmes Embarqués</strong></td>
+                <td>Maîtrise C/C++, architectures AVR/ARM, routage de cartes électroniques.</td>
+                <td>Finalisation complète du code et des schémas des kits de formation ; encadrement technique de 8 sessions majeures.</td>
+                <td><strong>30%</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Concepteur Mécanique & CAO</strong></td>
+                <td>Modélisation 3D avancée, calculs de structures, intégration cinématique.</td>
+                <td>Validation des plans de montage des structures robotiques ; prototypage et validation des châssis de tests.</td>
+                <td><strong>25%</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Lead Développeur Web/IA</strong></td>
+                <td>Python, architectures Web, modèles légers de Computer Vision.</td>
+                <td>Mise en production de la plateforme cloud du hub et intégration des outils numériques d'évaluation.</td>
+                <td><strong>25%</strong></td>
+            </tr>
+            <tr>
+                <td><strong>Chargé des Opérations & Médias</strong></td>
+                <td>Logistique d'événements, production de contenus, communication.</td>
+                <td>Couverture médiatique globale, gestion opérationnelle des flux de participants et relations établissements.</td>
+                <td><strong>20%</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Les Règles Contractuelles d'Acquisition (Vesting)</h3>
+    <p>
+        L'attribution finale des parts répond à un protocole rigoureux afin de sécuriser l'institution contre les abandons en cours de projet et d'aligner la valeur sur l'effort réel fourni :
+    </p>
+
+    <div class="rules-grid">
+        <div class="rule-item">
+            <div class="rule-title">1. La Période de Franchise (Cliff)</div>
+            <p class="rule-text">Une présence minimale d'un mois d'activité ininterrompue et validée est requise avant le déclenchement du droit d'acquisition. Tout départ avant ce terme annule l'attribution de parts.</p>
+        </div>
+        <div class="rule-item">
+            <div class="rule-title">2. L'Acquisition Mensuelle Proportionnelle (Vesting)</div>
+            <p class="rule-text">Les parts s'acquièrent mensuellement sur une période de 6 mois, conditionnées à la validation des indicateurs de performance (KPIs) par le comité fondateur.</p>
+        </div>
+        <div class="rule-item">
+            <div class="rule-title">3. Clause de Liquidité et Valorisation</div>
+            <p class="rule-text">Lors de l'activation de lignes de revenus commerciaux ou de levées de fonds institutionnelles, ces parts ouvrent droit aux dividendes ou à un rachat prioritaire valorisé.</p>
+        </div>
+    </div>
+
+</body>
+</html>
